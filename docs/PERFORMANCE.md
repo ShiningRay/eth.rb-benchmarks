@@ -1,5 +1,17 @@
 # Performance
 
+> **Where the changes live:** the optimizations below were split out of
+> [q9f/eth.rb#431](https://github.com/q9f/eth.rb/pull/431) into individual
+> pull requests per the upstream review —
+> [#433](https://github.com/q9f/eth.rb/pull/433) (integer serialization),
+> [#434](https://github.com/q9f/eth.rb/pull/434) (`hex?`/`prefixed?` booleans, breaking),
+> [#435](https://github.com/q9f/eth.rb/pull/435) (address checksum),
+> [#436](https://github.com/q9f/eth.rb/pull/436) (decoded address words),
+> [#437](https://github.com/q9f/eth.rb/pull/437) (`Type#size` memoization),
+> [#438](https://github.com/q9f/eth.rb/pull/438) (`Type.parse` cache),
+> [#439](https://github.com/q9f/eth.rb/pull/439) (RLP one-pass encoder),
+> [#440](https://github.com/q9f/eth.rb/pull/440) (shared secp256k1 context).
+
 Status: **implemented**. Stages 1–3 of the plan below are in `lib/`, measured,
 and re-verified against the baseline. The corresponding GitHub issue list is in
 [PERFORMANCE_ISSUES.md](./PERFORMANCE_ISSUES.md) (draft, not yet filed).
